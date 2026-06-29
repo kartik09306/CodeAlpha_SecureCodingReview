@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Secure Coding Review
 
 ## Objective
